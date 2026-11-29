@@ -29,11 +29,41 @@
             <a class="button secondary" href="https://scholar.google.co.uk/citations?user=PyjzaHMAAAAJ&amp;hl=en">Google Scholar</a>
           </div>
         </div>
-        <div class="art" aria-hidden="true">
-          <div class="clock"><div class="clock-inner"></div></div>
-          <span class="art-top">00:00</span><span class="art-right">06:00</span>
-          <span class="art-bottom">12:00</span><span class="art-left">18:00</span>
-        </div>
+        <svg class="art" viewBox="0 0 420 420" role="img" aria-labelledby="clock-title clock-description">
+          <title id="clock-title">The life clock</title>
+          <desc id="clock-description">Daily time and life-course transitions are shaped by families, schools, workplaces, and the state. Partnership, childbirth, parenthood, and retirement are examples of transitions with varied timing and order.</desc>
+          <circle cx="210" cy="210" r="198" fill="#1b352e" stroke="#658575"/>
+          <circle cx="210" cy="210" r="150" fill="none" stroke="#658575"/>
+          <circle cx="210" cy="210" r="143" pathLength="48" fill="none" stroke="#9baa78" stroke-dasharray=".10 .90" stroke-width="5"/>
+          <circle cx="210" cy="210" r="114" fill="#142b26" stroke="#658575"/>
+          <g fill="none" stroke-width="7" stroke-linecap="round">
+            <path d="M 129 129 A 114 114 0 0 1 291 129" stroke="#ddf18b"/>
+            <path d="M 291 129 A 114 114 0 0 1 291 291" stroke="#93bb9e"/>
+            <path d="M 291 291 A 114 114 0 0 1 129 291" stroke="#ddf18b"/>
+            <path d="M 129 291 A 114 114 0 0 1 129 129" stroke="#93bb9e"/>
+          </g>
+          <g text-anchor="middle" font-family="system-ui, sans-serif">
+            <g fill="#ddf18b" font-size="15" font-weight="650">
+              <text x="210" y="40">Family</text>
+              <text x="384" y="210" transform="rotate(90 384 210)">School</text>
+              <text x="210" y="390">Workplace</text>
+              <text x="36" y="210" transform="rotate(-90 36 210)">State</text>
+            </g>
+            <g fill="#b6c8ba" font-size="13" font-variant-numeric="tabular-nums">
+              <text x="210" y="85">00:00</text>
+              <text x="338" y="214">06</text>
+              <text x="210" y="344">12:00</text>
+              <text x="82" y="214">18</text>
+            </g>
+            <g fill="#f9faf5" font-size="14">
+              <text x="210" y="128">Partnership</text>
+              <text x="279" y="183">Childbirth</text>
+              <text x="210" y="299">Parenthood</text>
+              <text x="143" y="252">Retirement</text>
+            </g>
+            <text x="210" y="220" fill="#f9faf5" font-family="Georgia, serif" font-size="27">Life clock</text>
+          </g>
+        </svg>
       </div>
     </section>
     <section class="shell split" id="research">

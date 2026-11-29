@@ -42,13 +42,7 @@ h1 span { display: block; font: 400 clamp(1.4rem, 3vw, 2.4rem) system-ui, sans-s
 .primary:hover { background: #eef9bf; }
 .secondary { border-color: #8ea89b; }
 .secondary:hover { background: #29453c; }
-.art { position: relative; display: grid; place-items: center; aspect-ratio: 1; width: min(100%, 25rem); margin-inline: auto; color: #ccded1; font: .8rem ui-monospace, monospace; }
-.clock { width: 74%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: repeating-conic-gradient(from -1deg, #deeeab 0deg 2deg, transparent 2deg 7.5deg), conic-gradient(#527c6a 0 26%, #273f37 26% 49%, #8ead6c 49% 72%, #3c6454 72%); }
-.clock-inner { width: 65%; aspect-ratio: 1; display: grid; place-items: center; border: .65rem solid var(--ink); border-radius: 50%; background: conic-gradient(#acc66e 0 18%, #3f6858 18% 48%, #d9ed8b 48% 62%, #70987d 62%); }
-.clock-inner::after { content: ""; width: 54%; aspect-ratio: 1; border-radius: 50%; background: var(--ink); }
-.art span { position: absolute; }
-.art-top { top: 2%; } .art-bottom { bottom: 2%; }
-.art-right { right: 0; } .art-left { left: 0; }
+.art { display: block; width: min(100%, 25rem); height: auto; margin-inline: auto; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 8vw, 7rem); }
 .split, .section, .contact-inner { padding-block: clamp(3rem, 7vw, 6rem); }
 .split h2 { margin-bottom: 1rem; }
@@ -70,7 +64,7 @@ h1 span { display: block; font: 400 clamp(1.4rem, 3vw, 2.4rem) system-ui, sans-s
 @media (max-width: 730px) {
   .hero-inner, .split { grid-template-columns: 1fr; }
   .hero-inner { gap: 1.6rem; }
-  .art { width: min(85%, 18rem); }
+  .art { width: min(100%, 23rem); }
   .header, .contact-inner { flex-wrap: wrap; }
 }
 
