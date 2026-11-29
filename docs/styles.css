@@ -46,6 +46,8 @@ h1 { font-size: clamp(2.9rem, 6.5vw, 5.75rem); letter-spacing: -.065em; margin-b
 .split, .section, .contact-inner { padding-block: clamp(3rem, 7vw, 6rem); }
 .split h2 { margin-bottom: 1rem; }
 .split .label { margin-bottom: .65rem; color: var(--muted); }
+.bio { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: start; gap: 1.25rem; }
+.portrait { display: block; object-fit: cover; object-position: 50% 30%; border-radius: .55rem; }
 .themes > div, .papers li { border-top: 1px solid var(--line); padding-block: 1rem; }
 .themes > div:last-child, .papers li:last-child { border-bottom: 1px solid var(--line); }
 .themes dt { font-weight: 700; }
@@ -59,6 +61,10 @@ h1 { font-size: clamp(2.9rem, 6.5vw, 5.75rem); letter-spacing: -.065em; margin-b
 .papers h3 a { text-decoration-color: #6b8579; text-decoration-thickness: 1px; }
 .contact p { margin-top: .75rem; color: #e3ebe0; }
 .footer { padding-block: 1.25rem; color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 850px) {
+  .bio { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 730px) {
   .hero-inner, .split { grid-template-columns: 1fr; }
