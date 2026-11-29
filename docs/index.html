@@ -29,39 +29,109 @@
             <a class="button secondary" href="https://scholar.google.co.uk/citations?user=PyjzaHMAAAAJ&amp;hl=en">Google Scholar</a>
           </div>
         </div>
-        <svg class="art" viewBox="0 0 420 420" role="img" aria-labelledby="clock-title clock-description">
-          <title id="clock-title">The life clock</title>
-          <desc id="clock-description">Daily time and life-course transitions are shaped by families, schools, workplaces, and the state. Partnership, childbirth, parenthood, and retirement are examples of transitions with varied timing and order.</desc>
-          <circle cx="210" cy="210" r="198" fill="#1b352e" stroke="#658575"/>
-          <circle cx="210" cy="210" r="150" fill="none" stroke="#658575"/>
-          <circle cx="210" cy="210" r="143" pathLength="48" fill="none" stroke="#9baa78" stroke-dasharray=".10 .90" stroke-width="5"/>
-          <circle cx="210" cy="210" r="114" fill="#142b26" stroke="#658575"/>
-          <g fill="none" stroke-width="7" stroke-linecap="round">
-            <path d="M 129 129 A 114 114 0 0 1 291 129" stroke="#ddf18b"/>
-            <path d="M 291 129 A 114 114 0 0 1 291 291" stroke="#93bb9e"/>
-            <path d="M 291 291 A 114 114 0 0 1 129 291" stroke="#ddf18b"/>
-            <path d="M 129 291 A 114 114 0 0 1 129 129" stroke="#93bb9e"/>
+        <svg class="art" xmlns="http://www.w3.org/2000/svg" viewBox="110 110 420 420" role="img" aria-labelledby="title desc">
+          <title id="title">Daily time and the life course</title>
+          <desc id="desc">A 12-hour clock with icons for daily activities. The outer ring pairs life events with illustrative ages: completing education at 18–29, forming a partnership at 20–39, having children at 20–44, becoming a grandparent at 45–74, retiring at 55–74, and experiencing illness at any age.</desc>
+          <defs>
+            <path id="ticks" d="M320 210v10 M320 420v10 M210 320h10 M420 320h10 M265 224.7l5 8.7 M375 224.7l-5 8.7 M415.3 265l-8.7 5 M415.3 375l-8.7-5 M375 415.3l-5-8.7 M265 415.3l5-8.7 M224.7 375l8.7-5 M224.7 265l8.7 5"/>
+          </defs>
+          <rect x="110" y="110" width="420" height="420" rx="24" fill="#142b26"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(-114.5 320 320)" stroke="#d6e58b"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(-54.5 320 320)" stroke="#f4b38d"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(5.5 320 320)" stroke="#f0ce79"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(65.5 320 320)" stroke="#c2b5ed"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(125.5 320 320)" stroke="#82d5c4"/>
+          <circle cx="320" cy="320" r="164" fill="none" stroke-width="7" stroke-dasharray="140 891" transform="rotate(185.5 320 320)" stroke="#edadd0"/>
+          <circle cx="320" cy="320" r="128" fill="#1d3b32" stroke="#6a8b7b"/>
+          <use href="#ticks" stroke="#99b5a6" stroke-width="2"/>
+          <g fill="#f9faf5" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" dominant-baseline="central">
+            <text x="320" y="231">12</text><text x="364.5" y="243">1</text><text x="397" y="275.5">2</text>
+            <text x="409" y="320">3</text><text x="397" y="364.5">4</text><text x="364.5" y="397">5</text>
+            <text x="320" y="409">6</text><text x="275.5" y="397">7</text><text x="243" y="364.5">8</text>
+            <text x="231" y="320">9</text><text x="243" y="275.5">10</text><text x="275.5" y="243">11</text>
           </g>
-          <g text-anchor="middle" font-family="system-ui, sans-serif">
-            <g fill="#ddf18b" font-size="15" font-weight="650">
-              <text x="210" y="40">Family</text>
-              <text x="384" y="210" transform="rotate(90 384 210)">School</text>
-              <text x="210" y="390">Workplace</text>
-              <text x="36" y="210" transform="rotate(-90 36 210)">State</text>
+          <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="translate(320 262)" stroke="#f0ce79">
+              <title>Wake up</title>
+              <path d="M-10 5h20M-6 4a6 6 0 0 1 12 0M0-10v3M-8-7l2 2M8-7L6-5M-11-1h2M11-1H9"/>
             </g>
-            <g fill="#b6c8ba" font-size="13" font-variant-numeric="tabular-nums">
-              <text x="210" y="85">00:00</text>
-              <text x="338" y="214">06</text>
-              <text x="210" y="344">12:00</text>
-              <text x="82" y="214">18</text>
+            <g transform="translate(361 279)" stroke="#82d5c4">
+              <title>Commute</title>
+              <rect x="-9" y="-8" width="18" height="14" rx="3"/>
+              <path d="M-9 0H9M-5 6v3M5 6v3M-5 3h1M4 3h1"/>
             </g>
-            <g fill="#f9faf5" font-size="14">
-              <text x="210" y="128">Partnership</text>
-              <text x="279" y="183">Childbirth</text>
-              <text x="210" y="299">Parenthood</text>
-              <text x="143" y="252">Retirement</text>
+            <g transform="translate(378 320)" stroke="#c2b5ed">
+              <title>Work</title>
+              <rect x="-8" y="-8" width="16" height="12" rx="1.5"/>
+              <path d="M-8 4l-3 4h22L8 4M-2 6h4"/>
             </g>
-            <text x="210" y="220" fill="#f9faf5" font-family="Georgia, serif" font-size="27">Life clock</text>
+            <g transform="translate(361 361)" stroke="#f4b38d">
+              <title>Have coffee or a meal</title>
+              <path d="M-8-4H5v5a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5zM5-3h2a3 3 0 0 1 0 6H5M-10 9H9M-4-7v-3M1-7v-3"/>
+            </g>
+            <g transform="translate(320 378)" stroke="#d6e58b">
+              <title>Do housework</title>
+              <path d="M5-10L0 1M-5-1L4 3l-3 7-11-5zM-4 2l-2 4M0 4l-2 4"/>
+            </g>
+            <g transform="translate(279 361)" stroke="#edadd0">
+              <title>Care for children</title>
+              <circle cx="-4" cy="-6" r="3"/>
+              <circle cx="6" cy="-2" r="2.5"/>
+              <path d="M-10 8V3a6 6 0 0 1 12 0v5M2 8V6a4 4 0 0 1 8 0v2"/>
+            </g>
+            <g transform="translate(262 320)" stroke="#82d5c4">
+              <title>Leisure</title>
+              <path d="M0-5C-3-8-7-8-10-7V6c4-1 7-1 10 2 3-3 6-3 10-2V-7C7-8 3-8 0-5v13"/>
+            </g>
+            <g transform="translate(279 279)" stroke="#c2b5ed">
+              <title>Go to bed</title>
+              <path d="M-10-6V8M10 3v5M-10 4h20V1a3 3 0 0 0-3-3H-2v6"/>
+              <circle cx="-6" cy="-1" r="2"/>
+            </g>
+          </g>
+          <circle cx="320" cy="320" r="38" fill="#142b26" stroke="#527467"/>
+          <g fill="none" stroke="#d6e58b" stroke-linecap="round" transform="translate(320 320)">
+            <path d="M0 0v-23" transform="rotate(-55)" stroke-width="4"/>
+            <path d="M0 0v-32" transform="rotate(60)" stroke-width="3"/>
+          </g>
+          <circle cx="320" cy="320" r="3" fill="#f9faf5"/>
+          <g font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">
+            <text x="320" y="175" fill="#d6e58b">18–29</text>
+            <text x="446" y="247" transform="rotate(60 446 247)" fill="#f4b38d">20–39</text>
+            <text x="446" y="393" transform="rotate(-60 446 393)" fill="#f0ce79">20–44</text>
+            <text x="320" y="465" fill="#c2b5ed">45–74</text>
+            <text x="194" y="393" transform="rotate(60 194 393)" fill="#82d5c4">55–74</text>
+            <text x="194" y="247" transform="rotate(-60 194 247)" fill="#edadd0">0+</text>
+          </g>
+          <g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="translate(320 130)" stroke="#d6e58b">
+              <title>Graduation cap</title>
+              <path d="M-13-3L0-9l13 6L0 3zM-8 0v6c5 4 11 4 16 0V0M13-3v9"/>
+            </g>
+            <g transform="translate(485 225)" stroke="#f4b38d">
+              <title>Linked rings</title>
+              <circle cx="-5" cy="0" r="7"/>
+              <path d="M1-5a7 7 0 1 1 0 10"/>
+            </g>
+            <g transform="translate(485 415)" stroke="#f0ce79">
+              <title>Baby stroller</title>
+              <path d="M-11-7h4l3 12h11a5 5 0 0 0 5-5H-5M4 0v-9a9 9 0 0 1 8 9"/>
+              <circle cx="-2" cy="9" r="2"/><circle cx="8" cy="9" r="2"/>
+            </g>
+            <g transform="translate(320 510)" stroke="#c2b5ed">
+              <title>Grandparent and grandchild</title>
+              <circle cx="-5" cy="-6" r="4"/><circle cx="7" cy="-2" r="3"/>
+              <path d="M-12 10V5a7 7 0 0 1 14 0v5M2 10V8a5 5 0 0 1 10 0v2M-8-6h6"/>
+            </g>
+            <g transform="translate(155 415)" stroke="#82d5c4">
+              <title>Park bench</title>
+              <path d="M-10-8h20v5h-20zM-7-3v5M7-3v5M-12 2h24v4h-24zM-8 6v4M8 6v4"/>
+            </g>
+            <g transform="translate(155 225)" stroke="#edadd0">
+              <title>Health cross</title>
+              <rect x="-11" y="-11" width="22" height="22" rx="5"/>
+              <path d="M-2-6h4v4h4v4H2v4h-4V2h-4v-4h4z"/>
+            </g>
           </g>
         </svg>
       </div>
