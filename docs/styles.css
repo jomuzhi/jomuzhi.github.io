@@ -68,6 +68,18 @@ h1 { font-size: clamp(2.9rem, 6.5vw, 5.75rem); letter-spacing: -.065em; margin-b
 .themes dd, .papers p { color: var(--muted); }
 .publication-band, #teaching { background: #e9f0e6; }
 #publications, #students { background: var(--paper); }
+.talk-logo {
+  float: right;
+  width: min(100px, 28%);
+  height: 42px;
+  object-fit: contain;
+  margin: 0 0 .35rem .8rem;
+}
+.talk-logo-dark {
+  padding: .3rem;
+  border-radius: .3rem;
+  background: var(--ink);
+}
 .section-head { margin-bottom: 1.5rem; align-items: baseline; flex-wrap: wrap; }
 .papers { list-style: none; margin: 0; padding: 0; }
 .papers li { display: grid; grid-template-columns: 4rem 1fr; gap: .5rem 1.3rem; align-items: baseline; }
