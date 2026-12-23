@@ -215,3 +215,22 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 @media (max-width: 650px) {
   .profile .portrait { width: 8rem; height: 8rem; }
 }
+
+#research { padding-block: 0 1.8rem; }
+#research h1 { font-size: clamp(1.8rem, 3vw, 2.25rem); margin-bottom: .8rem; }
+#research .intro { max-width: none; }
+#research .bio { margin-block: .9rem 1.7rem; }
+#primary-interests { margin-bottom: 1rem; }
+#research .interest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+#research .interest-grid > div { border: 0; padding: 0; }
+#research .interest-grid dt { display: grid; grid-template-rows: 2.75rem auto; gap: .45rem; min-height: 6.1rem; }
+#research .interest-grid .research-icon { width: 2.5rem; height: 2.5rem; margin: 0; }
+#research .interest-grid dd { margin: .5rem 0 0; font-size: .94rem; line-height: 1.6; }
+@media (max-width: 950px) {
+  #research .interest-grid { grid-template-columns: 1fr; gap: 1.3rem; }
+  #research .interest-grid dt { min-height: 0; }
+}
