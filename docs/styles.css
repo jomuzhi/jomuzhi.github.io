@@ -178,7 +178,7 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 .split h2 { margin-bottom: .6rem; }
 .themes > div, .papers li { padding-block: .8rem; }
 .themes > div:last-child, .papers li:last-child { border-bottom: 0; }
-.publication-band, #teaching { background: #f1f5f2; }
+.publication-band, #publications, #teaching { background: #f1f5f2; }
 #talks, #students { background: #fff; }
 .papers li { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .5rem 1rem; }
 .papers h3 { font-size: 1.06rem; font-weight: 650; line-height: 1.45; margin-bottom: .15rem; }
