@@ -218,8 +218,9 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 
 #research { padding-block: 0 1.8rem; }
 #research h1 { font-size: clamp(1.8rem, 3vw, 2.25rem); margin-bottom: .8rem; }
-#research .intro { max-width: none; }
-#research .bio { margin-block: .9rem 1.7rem; }
+#research .intro, #research .bio { max-width: none; font-size: 1.06rem; line-height: 1.7; color: var(--ink); }
+#research .bio { margin-block: 0 .55rem; }
+#research .intro { margin-bottom: 1.7rem; }
 #primary-interests { margin-bottom: 1rem; }
 #research .interest-grid {
   display: grid;
