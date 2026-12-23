@@ -220,7 +220,13 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 #research h1 { font-size: clamp(1.8rem, 3vw, 2.25rem); margin-bottom: .8rem; }
 #research .intro, #research .bio { max-width: none; font-size: 1.06rem; line-height: 1.7; color: var(--ink); }
 #research .bio { margin-block: 0 .55rem; }
-#research .intro { margin-bottom: 1.7rem; }
+#research .about-overview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(11rem, 14rem); align-items: center; gap: 1.25rem; margin-bottom: 1.7rem; }
+#research .about-clock { display: block; width: 100%; }
+#research .about-clock img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  #research .about-overview { grid-template-columns: 1fr; }
+  #research .about-clock { width: min(100%, 14rem); justify-self: center; }
+}
 #primary-interests { margin-bottom: 1rem; }
 #research .interest-grid {
   display: grid;
