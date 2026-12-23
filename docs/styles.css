@@ -208,3 +208,10 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 @media (max-width: 400px) {
   .hero-inner { grid-template-columns: 1fr; }
 }
+
+.profile-clock { display: block; }
+.profile .portrait { width: min(100%, 12rem); height: auto; aspect-ratio: 1; }
+.hero-inner { grid-template-columns: 1fr; }
+@media (max-width: 650px) {
+  .profile .portrait { width: 8rem; height: 8rem; }
+}
