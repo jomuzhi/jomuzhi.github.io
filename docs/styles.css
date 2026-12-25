@@ -213,9 +213,15 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
 
 .profile-clock { display: block; }
 .profile .portrait { width: min(100%, 12rem); height: auto; aspect-ratio: 1; }
+.profile-portrait-frame { position: relative; width: min(100%, 12rem); }
+.portrait-label { position: absolute; z-index: 1; padding: .12rem .25rem; background: #fff; color: var(--link); font: 600 .53rem/1.2 ui-monospace, monospace; letter-spacing: .045em; text-transform: uppercase; white-space: nowrap; }
+.portrait-label::before { content: ""; display: inline-block; width: .25rem; height: .25rem; margin-right: .25rem; border-radius: 50%; background: currentColor; vertical-align: .08em; }
+.portrait-label-time { top: .2rem; left: 0; }
+.portrait-label-life { bottom: .2rem; right: 0; }
 .hero-inner { grid-template-columns: 1fr; }
 @media (max-width: 650px) {
-  .profile .portrait { width: 8rem; height: 8rem; }
+  .profile-portrait-frame { float: left; width: 8rem; margin: 0 1rem .5rem 0; }
+  .profile .portrait { float: none; width: 8rem; height: 8rem; margin: 0; }
 }
 
 #research { padding-block: 0 1.8rem; }
